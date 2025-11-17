@@ -5,8 +5,10 @@ MarsCore（火星代码）——由中国开发者Mars（原名MA YU CHAO ）创
 marscore.downloader.recap这这是一个强大的多进程、多线程 Parquet 文件图像下载器，支持断点续传、进度监控和错误恢复。专门用于从包含图像 URL 的 Parquet 文件中批量下载图片,支持多进程+多线程组合，每个进程负责一个parquet文件，每个partquet支持多线程切片分段下载图片，主要支持下载Recap-DataComp-1B多模态数据集
 
 
+安装：pip install marscore
 
-核心函数
+
+使用示例：
 python
 results = marscore.downloader.recap(
     urls=download_urls,
