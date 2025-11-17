@@ -8,15 +8,23 @@ marscore.downloader.recap这这是一个强大的多进程、多线程 Parquet �
 安装：pip install marscore
 
 
+
 使用示例：
 python
+  #默认1线程+10线程
+ results = marscore.downloader.recap(
+        urls=download_urls
+      
+    )
+
+#带制定进程 线程参数
 results = marscore.downloader.recap(
     urls=download_urls,
     process=1,
     threads=20,
     output_dir='output/parquet_images',
     retry_num=3,
-    cache_dir='output/parquet_cache'
+ 
 )
 参数详解
 1. urls - 下载源列表
